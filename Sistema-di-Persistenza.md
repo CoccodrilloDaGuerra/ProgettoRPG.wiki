@@ -21,23 +21,15 @@ public interface SaveRepository {
     boolean saveExists();
 }```
 
-JsonSaveRepository è l'unica implementazione attuale, e usa Gson per serializzare/deserializzare
+JsonSaveRepository è l'unica implementazione attuale, e usa Gson per serializzare/deserializzare `SaveData` su un file `saves/savegame.json`. Il resto 
 
-`SaveData` su un file `saves/savegame.json`. 
+del codice (in particolare `GameSession`, nel layer application) dipende solo dall'interfaccia, non dall'implementazione concreta; ciò consente, in 
 
-Il resto del codice (in particolare `GameSession`, nel layer application) dipende solo dall'interfaccia,
-
-non dall'implementazione concreta;
-
-ciò consente, in teoria, di sostituire il salvataggio JSON con un'altra tecnologia
-
-(ad esempio un database) modificando solo questa classe.
+teoria, di sostituire il salvataggio JSON con un'altra tecnologia (ad esempio un database) modificando solo questa classe.
 
 ## Il problema della deserializzazione polimorfica
 
-Item è un'interfaccia con più implementazioni (Potion, TrophyItem). 
-
-Gson, di base, non sa determinare quale classe concreta istanziare quando 
+Item è un'interfaccia con più implementazioni (Potion, TrophyItem). Gson, di base, non sa determinare quale classe concreta istanziare quando 
 
 deserializza un campo di tipo `Item` da un JSON generico.
 
@@ -60,6 +52,4 @@ this.gson = new GsonBuilder()
         .create();
 ```
 
-Questa soluzione mantiene il dominio pulito: `Item` e le sue implementazioni non contengono nessuna logica specifica di Gson, 
-il campo `type` è un dato di dominio legittimo utile anche per la UI, ad esempio per distinguere visivamente pozioni e trofei,
-non un dettaglio tecnico di persistenza.
+Questa soluzione mantiene il dominio pulito: `Item` e le sue implementazioni non contengono nessuna logica specifica di Gson, il campo `type` è un dato di dominio legittimo (utile anche per la UI, ad esempio per distinguere visivamente pozioni e trofei), non un dettaglio tecnico di persistenza.
