@@ -11,8 +11,12 @@ Questa wiki approfondisce le scelte architetturali e di design prese durante lo 
 ## Pagine
 
 -[Architettura](Architettura) - organizzazione in layer e regole di dipendenza
+
 -[Decisioni di Design](Decisioni-di-Design) - scelte architetturali rilevanti e motivazioni
+
 -[Possibili estensioni future](Possibili-estensioni-future) - direzioni di sviluppo coerenti con l'architettura attuale
+
 -[Sistema di Combattimento](Sistema-di-Combattimento) - come funziona il combattimento a turni
+
 -[Sistema di persistenza](Sistema-di-persistenza) - salvataggio/caricamento e deserializzazione polimorfica
 
