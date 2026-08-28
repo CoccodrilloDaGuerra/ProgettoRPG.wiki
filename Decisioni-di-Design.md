@@ -1,4 +1,4 @@
-#  # DECISIONI DI DESIGN
+# DECISIONI DI DESIGN
   Questa pagina documenta le scelte architetturali più rilevanti prese durante lo sviluppo di Beast Quest, spiegando il ragionamento dietro ognuna di esse.
 
 ## 1. Combattenti: interfaccia + classe astratta, non solo ereditarietà
