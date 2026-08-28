@@ -8,7 +8,7 @@ Questa wiki approfondisce le scelte architetturali e di design prese durante lo 
 [README](https://github.com/CoccodrilloDaGuerra/ProgettoRPG#readme) del repository.
 
 
-## Pagine
+ Pagine
 
 -[Architettura](Architettura) - organizzazione in layer e regole di dipendenza
 
