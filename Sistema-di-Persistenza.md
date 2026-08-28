@@ -21,11 +21,9 @@ public interface SaveRepository {
     boolean saveExists();
 }```
 
-JsonSaveRepository è l'unica implementazione attuale, e usa Gson per serializzare/deserializzare `SaveData` su un file `saves/savegame.json`. Il resto 
-
-del codice (in particolare `GameSession`, nel layer application) dipende solo dall'interfaccia, non dall'implementazione concreta; ciò consente, in 
-
-teoria, di sostituire il salvataggio JSON con un'altra tecnologia (ad esempio un database) modificando solo questa classe.
+JsonSaveRepository è l'unica implementazione attuale, e usa Gson per serializzare/deserializzare `SaveData` su un file `saves/savegame.json`. 
+Il resto del codice (in particolare `GameSession`, nel layer application) dipende solo dall'interfaccia, non dall'implementazione concreta;
+ciò consente, in teoria, di sostituire il salvataggio JSON con un'altra tecnologia (ad esempio un database) modificando solo questa classe.
 
 ## Il problema della deserializzazione polimorfica
 
