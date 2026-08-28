@@ -1,7 +1,5 @@
 # Architettura
 
-# Architettura
-
 Beast Quest è organizzato in quattro layer , con l'obiettivo di mantenere il dominio del gioco indipendente dai dettagli di interfaccia grafica e persistenza, seguendo il principio di **Dependency Inversion**.
 
 Struttura dei package:
